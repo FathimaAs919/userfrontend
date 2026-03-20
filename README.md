@@ -118,8 +118,3 @@ npm run build	Create production build
 npm test	Run frontend tests
 Help & Documentation
 
-React Docs
-
-Ant Design Docs
-
-Axios Docs
