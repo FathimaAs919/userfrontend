@@ -34,7 +34,7 @@ Setup
 
 Clone the repository
 
-git clone <frontend_repo_url>
+git clone (https://github.com/FathimaAs919/userfrontend)
 cd users-frontend
 
 Install dependencies
